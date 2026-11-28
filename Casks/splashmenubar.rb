@@ -1,6 +1,6 @@
 cask "splashmenubar" do
-  version "1.0.17"
-  sha256 "da16e8c5e34752524a28a2068bec3044e9c92a10d65ac5a373f031fb347df814"
+  version "1.0.18"
+  sha256 "59ba1ceff33d51f874c7befe049d338c5fbcf92f8be4e4f09a635cf1f9e0f32a"
 
   url "https://github.com/danastott/splashmenubar/releases/download/v#{version}/SplashMenuBar-#{version}.zip"
   name "Splash Menu Bar"
