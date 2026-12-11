@@ -2,10 +2,10 @@ class SplashBtop < Formula
   desc "htop-style terminal monitor for the Splash harness"
   homepage "https://github.com/danastott/splash-btop"
   license "Apache-2.0"
-  version "0.5.3"
+  version "0.5.4"
 
   url "https://github.com/danastott/splash-btop/releases/download/v#{version}/splash-btop-#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "e8de17c642dfd43343ed44c3bd1c665f08ea104b7cf65b6a5f1182c3ec6358db"
+  sha256 "e3e182be33406b611c6f02c4622f17900d856571c1eef852fdb8f61fada5e646"
 
   livecheck do
     url :url
