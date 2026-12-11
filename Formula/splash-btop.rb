@@ -5,7 +5,7 @@ class SplashBtop < Formula
   version "0.5.4"
 
   url "https://github.com/danastott/splash-btop/releases/download/v#{version}/splash-btop-#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "e3e182be33406b611c6f02c4622f17900d856571c1eef852fdb8f61fada5e646"
+  sha256 "fa0d59d33338751e168d61dd176f396179bf778466e8b457361cf23cfa88922e"
 
   livecheck do
     url :url
